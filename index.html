@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="許家瑜的個人電子名片，包含作品、事蹟與聯絡方式。">
+  <title>許家瑜 | Personal Card</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#hero" aria-label="Back to top">
+      <span class="brand-mark">CY</span>
+      <span data-i18n="brand">許家瑜</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#timeline" data-i18n="navTimeline">事蹟</a>
+      <a href="#work" data-i18n="navWork">專案</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle theme">
+        <span class="sun">☼</span>
+        <span class="moon">☾</span>
+      </button>
+      <button class="text-button" id="langToggle" type="button" aria-label="Switch language">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="heroEyebrow">互動設計師 / 前端創作者 / 城市觀察者</p>
+        <h1>
+          <span data-i18n="heroName">許家瑜</span>
+          <span class="gradient-text" data-i18n="heroTitle">把資料變成會呼吸的介面。</span>
+        </h1>
+        <p class="hero-lede" data-i18n="heroLede">
+          我專注於打造具敘事感的網頁體驗，擅長把品牌、動畫與資料視覺化整合成一張令人記得住的電子名片。
+        </p>
+        <div class="hero-actions">
+          <a class="primary-action magnetic" href="#contact" data-i18n="heroCta">開始合作</a>
+          <a class="secondary-action magnetic" href="#work" data-i18n="heroAlt">查看作品</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Generative portrait card">
+        <div class="orbital-card">
+          <div class="profile-shell">
+            <img
+              class="profile-art"
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 520'%3E%3Cdefs%3E%3CradialGradient id='g' cx='48%25' cy='26%25' r='80%25'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='.3' stop-color='%2388f7ff'/%3E%3Cstop offset='.58' stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%230b1020'/%3E%3C/radialGradient%3E%3ClinearGradient id='hair' x1='0' x2='1'%3E%3Cstop stop-color='%23101827'/%3E%3Cstop offset='1' stop-color='%233a236e'/%3E%3C/linearGradient%3E%3Cfilter id='blur'%3E%3CfeGaussianBlur stdDeviation='14'/%3E%3C/filter%3E%3C/defs%3E%3Crect width='520' height='520' rx='96' fill='url(%23g)'/%3E%3Cg filter='url(%23blur)' opacity='.6'%3E%3Ccircle cx='105' cy='120' r='70' fill='%23ff7ab6'/%3E%3Ccircle cx='420' cy='360' r='96' fill='%2300e5ff'/%3E%3C/g%3E%3Cpath d='M144 238c0-92 53-160 124-160 75 0 130 69 130 164v98H144z' fill='url(%23hair)'/%3E%3Ccircle cx='267' cy='247' r='93' fill='%23f2c7ad'/%3E%3Cpath d='M179 216c31-67 88-101 165-81 24 39 21 77 4 107-59-2-112-18-169-26z' fill='%23101722'/%3E%3Ccircle cx='231' cy='259' r='8' fill='%23101722'/%3E%3Ccircle cx='304' cy='259' r='8' fill='%23101722'/%3E%3Cpath d='M242 314c22 18 51 18 73 0' fill='none' stroke='%239f4d5f' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M151 418c26-70 70-106 117-106s91 36 117 106' fill='%23f5f7fb'/%3E%3Cpath d='M208 414l60-84 61 84z' fill='%237c5cff' opacity='.86'/%3E%3Cpath d='M107 100h306v326H107z' fill='none' stroke='white' stroke-width='2' opacity='.22'/%3E%3C/svg%3E"
+              alt="許家瑜的抽象人像插畫"
+            >
+          </div>
+          <span class="orbit orbit-one"></span>
+          <span class="orbit orbit-two"></span>
+          <span class="orbit orbit-three"></span>
+        </div>
+        <div class="floating-metric metric-a">
+          <strong data-count="48">0</strong>
+          <span data-i18n="metricProjects">互動專案</span>
+        </div>
+        <div class="floating-metric metric-b">
+          <strong data-count="12">0</strong>
+          <span data-i18n="metricAwards">設計獎項</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Interests">
+      <div class="marquee-track">
+        <span>Motion Design</span><span>Creative Coding</span><span>Data Storytelling</span><span>Photography</span>
+        <span>Urban Futures</span><span>UX Research</span><span>Motion Design</span><span>Creative Coding</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutEyebrow">關於我</p>
+        <h2 data-i18n="aboutTitle">在秩序與驚喜之間，設計可被感受到的資訊。</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass-panel reveal">
+          <h3 data-i18n="aboutCard1Title">目前身分</h3>
+          <p data-i18n="aboutCard1Text">自由接案前端設計師，曾任新創產品設計顧問，擅長建立視覺系統與互動原型。</p>
+        </article>
+        <article class="glass-panel reveal">
+          <h3 data-i18n="aboutCard2Title">興趣</h3>
+          <p data-i18n="aboutCard2Text">夜間攝影、合成器音色、咖啡地圖、展覽筆記，以及把 Excel 做得像太空船儀表板。</p>
+        </article>
+        <article class="glass-panel reveal">
+          <h3 data-i18n="aboutCard3Title">個人特色</h3>
+          <p data-i18n="aboutCard3Text">能在抽象需求中快速找出敘事主軸，並用動畫節奏讓內容自然被看見。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="timeline">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="timelineEyebrow">事蹟</p>
+        <h2 data-i18n="timelineTitle">一些虛構但很像真的里程碑。</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <time>2026</time>
+          <h3 data-i18n="t1Title">入選 Asia Digital Craft 30 Under 30</h3>
+          <p data-i18n="t1Text">以「Live Resume」互動履歷作品獲選年度新銳創作者。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <time>2025</time>
+          <h3 data-i18n="t2Title">打造城市資料展演裝置</h3>
+          <p data-i18n="t2Text">把捷運人流、雨量與音訊資料轉成可觸控的沉浸式牆面。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <time>2024</time>
+          <h3 data-i18n="t3Title">協助品牌網站轉換率提升 38%</h3>
+          <p data-i18n="t3Text">重構首屏敘事、動畫節奏與行動裝置購買流程。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section work" id="work">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="workEyebrow">精選專案</p>
+        <h2 data-i18n="workTitle">像產品發表會一樣，把作品一幕一幕推近。</h2>
+      </div>
+      <div class="work-grid">
+        <article class="project-card reveal">
+          <div class="project-visual visual-one"></div>
+          <p>01</p>
+          <h3 data-i18n="p1Title">Nebula Note</h3>
+          <span data-i18n="p1Text">AI 靈感筆記工具，包含情緒標籤與動態知識星圖。</span>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-two"></div>
+          <p>02</p>
+          <h3 data-i18n="p2Title">Pulse Retail</h3>
+          <span data-i18n="p2Text">零售營運儀表板，讓店長用 30 秒看懂一整天。</span>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-three"></div>
+          <p>03</p>
+          <h3 data-i18n="p3Title">Monsoon Archive</h3>
+          <span data-i18n="p3Text">把雨聲、照片與地圖做成一座可以瀏覽的記憶資料庫。</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-panel reveal">
+        <p class="eyebrow" data-i18n="contactEyebrow">聯絡我</p>
+        <h2 data-i18n="contactTitle">如果你的想法需要一點速度、光和秩序，我們可以聊聊。</h2>
+        <div class="contact-links">
+          <a class="magnetic" href="mailto:hello@chiayu-studio.fake">hello@chiayu-studio.fake</a>
+          <a class="magnetic" href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+          <a class="magnetic" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="magnetic" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="magnetic" href="https://line.me/" target="_blank" rel="noreferrer">LINE</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
